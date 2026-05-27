@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShikshaSetu - Your Path to Success</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 2rem;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: #1e3c72;
+            font-weight: bold;
+        }
+
+        .logo-text h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .tagline {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .lang-selector, .login-btn, .signup-btn {
+            padding: 0.5rem 1rem;
+            border: 2px solid white;
+            background: transparent;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .login-btn:hover, .lang-selector:hover {
+            background: white;
+            color: #1e3c72;
+        }
+
+        .signup-btn {
+            background: white;
+            color: #1e3c72;
+        }
+
+        .signup-btn:hover {
+            background: #f0f0f0;
+        }
+
+        .nav-bar {
+            background: #34495e;
+            padding: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            overflow-x: auto;
+        }
+
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            min-width: 120px;
+            border-right: 1px solid #455a71;
+        }
+
+        .nav-item:hover, .nav-item.active {
+            background: #2c3e50;
+            transform: translateY(-2px);
+        }
+
+        .nav-item:last-child {
+            border-right: none;
+        }
+
+        .nav-icon {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .nav-text {
+            font-size: 0.8rem;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .main-content {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .hero-section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            color: #1e3c72;
+            margin-bottom: 1rem;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto 2rem auto;
+            line-height: 1.6;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            border-left: 4px solid #3498db;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: #3498db;
+            margin-bottom: 1rem;
+        }
+
+        .feature-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #1e3c72;
+        }
+
+        .feature-description {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .stats-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 2rem;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 600px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        .chatbot {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+        }
+
+        .chatbot:hover {
+            transform: scale(1.1);
+        }
+
+        .chatbot-window {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 350px;
+            height: 400px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            display: none;
+            flex-direction: column;
+        }
+
+        .chatbot-header {
+            background: #1e3c72;
+            color: white;
+            padding: 1rem;
+            border-radius: 10px 10px 0 0;
+            text-align: center;
+        }
+
+        .chatbot-body {
+            flex: 1;
+            padding: 1rem;
+            overflow-y: auto;
+        }
+
+        .chatbot-input {
+            padding: 1rem;
+            border-top: 1px solid #eee;
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .chatbot-input input {
+            flex: 1;
+            padding: 0.5rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .form-group {
+            margin: 1.5rem 0;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: #1e3c72;
+            box-shadow: 0 0 5px rgba(30, 60, 114, 0.3);
+        }
+
+        .btn-primary {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+        }
+
+        .content-section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .filter-section {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            border: 1px solid #e9ecef;
+        }
+
+        .filter-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .chat-message {
+            padding: 0.8rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 10px;
+            max-width: 80%;
+        }
+
+        .user-message {
+            background: #1e3c72;
+            color: white;
+            margin-left: auto;
+            text-align: right;
+        }
+
+        .bot-message {
+            background: #f0f0f0;
+            color: #333;
+        }
+
+        .offline-indicator {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            padding: 0.5rem 1rem;
+            background: #e74c3c;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            display: none;
+        }
+
+        .online-indicator {
+            background: #27ae60;
+        }
+
+        .college-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            background: #f9f9f9;
+        }
+
+        .college-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .college-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #1e3c72;
+        }
+
+        .college-ranking {
+            background: #27ae60;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+        }
+
+        .college-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .course-timeline {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+            border-left: 4px solid #3498db;
+        }
+
+        .timeline-item {
+            display: flex;
+            align-items: center;
+            margin: 0.5rem 0;
+            padding: 0.5rem;
+            background: white;
+            border-radius: 3px;
+        }
+
+        .timeline-icon {
+            margin-right: 0.8rem;
+            font-size: 1.2rem;
+        }
+
+        .quiz-container {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+
+        .question {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .question h3 {
+            color: #1e3c72;
+            margin-bottom: 1rem;
+        }
+
+        .options {
+            display: grid;
+            gap: 0.5rem;
+        }
+
+        .option {
+            padding: 0.8rem;
+            background: #f0f0f0;
+            border: 2px solid transparent;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .option:hover {
+            background: #e0e0e0;
+            border-color: #1e3c72;
+        }
+
+        .option.selected {
+            background: #1e3c72;
+            color: white;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .video-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .video-thumbnail {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+
+        .video-info {
+            padding: 1rem;
+        }
+
+        .video-title {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #1e3c72;
+        }
+
+        .video-description {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 1rem 0;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: width 0.3s ease;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-content {
+                flex-direction: column;
+            }
+
+            .nav-item {
+                flex-direction: row;
+                justify-content: flex-start;
+                border-right: none;
+                border-bottom: 1px solid #455a71;
+            }
+
+            .nav-icon {
+                margin-right: 1rem;
+                margin-bottom: 0;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .chatbot-window {
+                width: 300px;
+                right: 10px;
+            }
+
+            .college-info {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* Hide Google Translate default elements */
+#google_translate_element {
+    display: inline-block;
+}
+
+.goog-te-banner-frame {
+    display: none !important;
+}
+
+.goog-te-gadget {
+    font-family: inherit !important;
+    font-size: 0 !important;
+}
+
+.goog-te-gadget span {
+    display: none !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+    padding: 0.5rem 1rem;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.goog-te-gadget .goog-te-combo:hover {
+    background: white;
+    color: #1e3c72;
+}
+
+body {
+    top: 0 !important;
+    position: relative !important;
+}
+
+.skiptranslate {
+    display: inline-block;
+}
+
+/* Style the dropdown */
+.goog-te-combo option {
+    color: #333;
+    background: white;
+}
+
+/* Remove "Powered by" text */
+.goog-logo-link {
+    display: none !important;
+}
+
+.goog-te-gadget span {
+    display: none !important;
+}
+
+.goog-te-gadget > span > a {
+    display: none !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+    margin: 0 !important;
+}
+/* Better styling for Google Translate */
+.goog-te-gadget {
+    color: transparent !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+    padding: 0.5rem 1rem;
+    border: 2px solid white;
+    background: transparent;
+    color: white !important;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+.goog-te-combo option {
+    background: #1e3c72;
+    color: white;
+}
+
+/* Fix for iframe overlay */
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+
+body {
+    top: 0px !important;
+}
+    </style>
+   <script type="text/javascript">
+    function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+            pageLanguage: 'en',
+            includedLanguages: 'en,te,hi,ta,kn,ml',
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+            autoDisplay: false
+        }, 'google_translate_element');
+    }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></head>
+<body>
+    <div class="offline-indicator" id="networkStatus">📶 Online</div>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="logo">🎓</div>
+                <div class="logo-text">
+                    <h1>ShikshaSetu</h1>
+                    <p class="tagline">Your Path to Success</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <div id="google_translate_element"></div>
+                <a href="login.php" class="login-btn">📋 Login</a>
+                <a href="login.php" class="signup-btn">👤 Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-bar">
+    <div class="nav-content">
+        <a href="javascript:void(0)" class="nav-item active" onclick="showContent('dashboard', this)">
+            <div class="nav-icon">🏠</div>
+            <div class="nav-text">Dashboard</div>
+        </a>
+        <a href="javascript:void(0)" class="nav-item" onclick="showContent('career-path', this)">
+            <div class="nav-icon">🎯</div>
+            <div class="nav-text">Career Path</div>
+        </a>
+        <a href="javascript:void(0)" class="nav-item" onclick="showContent('courses', this)">
+            <div class="nav-icon">📚</div>
+            <div class="nav-text">Courses</div>
+        </a>
+        <a href="quiz.php" class="nav-item">
+            <div class="nav-icon">🧠</div>
+            <div class="nav-text">Aptitude Test</div>
+        </a>
+        <a href="javascript:void(0)" class="nav-item" onclick="showContent('resources', this)">
+            <div class="nav-icon">📖</div>
+            <div class="nav-text">E-Resources</div>
+        </a>
+        <a href="javascript:void(0)" class="nav-item" onclick="showContent('videos', this)">
+            <div class="nav-icon">🎥</div>
+            <div class="nav-text">Video Lectures</div>
+        </a>
+        
+       
+       
+        <a href="javascript:void(0)" class="nav-item" onclick="showContent('gamified', this)">
+            <div class="nav-icon">🎮</div>
+            <div class="nav-text">Gamified Learning</div>
+        </a>
+    </div>
+</nav>
+
+    <main class="main-content">
+        <div id="content-area">
+            <section class="hero-section">
+                <h1 class="hero-title">Welcome to ShikshaSetu</h1>
+                <p class="hero-description">
+                    Your comprehensive platform for personalized career guidance, educational resources, and skill development. 
+                    Navigate your educational journey with AI-powered recommendations, expert guidance, and industry insights.
+                </p>
+                
+                <div class="stats-section">
+                    <div class="stat-card">
+                        <div class="stat-number">10,000+</div>
+                        <div class="stat-label">Students Guided</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Career Paths</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">AI Support</div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <div class="feature-title">AI-Powered Chatbot</div>
+                    <div class="feature-description">Get instant answers to your queries with our intelligent chatbot available 24/7 in multiple languages.</div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <div class="feature-title">Multi-Language Support</div>
+                    <div class="feature-description">Access content in your preferred language with integrated Google Translator support.</div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-title">Offline Mode</div>
+                    <div class="feature-description">Take quizzes offline and sync your progress when you're back online. Perfect for low network areas.</div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📧</div>
+                    <div class="feature-title">Auto SMS Notifications</div>
+                    <div class="feature-description">Stay updated with important deadlines, exam dates, and admission notifications via SMS.</div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <div class="feature-title">Complete Admission Process</div>
+                    <div class="feature-description">From entrance exam preparation to post-admission guidance, we support your entire educational journey.</div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎮</div>
+                    <div class="feature-title">Gamified Learning</div>
+                    <div class="feature-description">Make learning fun with badges, leaderboards, and achievement systems that motivate you to excel.</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            <h2>🔐 Login to ShikshaSetu</h2>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label>📧 Email/Phone Number:</label>
+                    <input type="text" id="loginEmail" placeholder="Enter your email or phone number" required>
+                </div>
+                <div class="form-group">
+                    <label>🔒 Password:</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                </div>
+                <div class="form-group">
+                    <label>👤 User Type:</label>
+                    <select id="loginUserType" required>
+                        <option value="">Select User Type</option>
+                        <option value="student">Student</option>
+                        <option value="parent">Parent</option>
+                        <option value="counselor">Career Counselor</option>
+                        <option value="alumni">Alumni</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Login to Dashboard</button>
+                <p style="text-align: center; margin-top: 1rem;">
+                    <a href="#" style="color: #1e3c72;">Forgot Password?</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('signupModal')">&times;</span>
+            <h2>🎓 Join ShikshaSetu Family</h2>
+            <form onsubmit="handleSignup(event)">
+                <div class="form-group">
+                    <label>👤 Full Name:</label>
+                    <input type="text" id="signupName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label>📧 Email Address:</label>
+                    <input type="email" id="signupEmail" placeholder="Enter your email address" required>
+                </div>
+                <div class="form-group">
+                    <label>📱 Phone Number:</label>
+                    <input type="tel" id="signupPhone" placeholder="Enter your phone number" required>
+                </div>
+                <div class="form-group">
+                    <label>🎂 Date of Birth:</label>
+                    <input type="date" id="signupDob" required>
+                </div>
+                <div class="form-group">
+                    <label>🎓 Education Level:</label>
+                    <select id="signupEducation" required>
+                        <option value="">Select Education Level</option>
+                        <option value="10th">10th Standard</option>
+                        <option value="12th">12th Standard</option>
+                        <option value="graduate">Graduate</option>
+                        <option value="postgraduate">Post Graduate</option>
+                        <option value="phd">PhD</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>🏠 State:</label>
+                    <select id="signupState" required>
+                        <option value="">Select State</option>
+                        <option value="andhra-pradesh">Andhra Pradesh</option>
+                        <option value="telangana">Telangana</option>
+                        <option value="karnataka">Karnataka</option>
+                        <option value="tamil-nadu">Tamil Nadu</option>
+                        <option value="kerala">Kerala</option>
+                        <option value="other">Other States</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>🔒 Create Password:</label>
+                    <input type="password" id="signupPassword" placeholder="Create a strong password" required>
+                </div>
+                <div class="form-group">
+                    <label>🔒 Confirm Password:</label>
+                    <input type="password" id="signupConfirmPassword" placeholder="Confirm your password" required>
+                </div>
+                <button type="submit" class="btn-primary">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Chatbot -->
+    <div class="chatbot" onclick="toggleChatbot()">💬</div>
+    
+    <div class="chatbot-window" id="chatbotWindow">
+        <div class="chatbot-header">
+            <h3>ShikshaSetu Assistant</h3>
+            <small>Ask me anything about your career!</small>
+        </div>
+        <div class="chatbot-body" id="chatbotBody">
+            <div class="bot-message chat-message">
+                👋 Hello! I'm your ShikshaSetu Assistant. I can help you with:<br>
+                • Career guidance and planning<br>
+                • Course recommendations<br>
+                • Admission processes<br>
+                • Scholarship information<br>
+                • Government schemes<br><br>
+                What would you like to know today?
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChatEnter(event)">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+    
+
+    <script>
+    let isOnline = navigator.onLine;
+    let offlineData = [];
+    let currentUser = null;
+    let aptitudeAnswers = {};
+    
+    // Updated signup function with AI integration
+    function signup(){
+        // Store user data for AI system
+        const userData = {
+            name: document.getElementById('signupName').value,
+            email: document.getElementById('signupEmail').value,
+            education: document.getElementById('signupEducation').value,
+            state: document.getElementById('signupState').value
+        };
+        localStorage.setItem('studentData', JSON.stringify(userData));
+        window.location.href = "career-guidance.html";
+    }
+    
+    // Your existing contentData object (copy from your working fresh.html)
+    const contentData = {
+        'dashboard': `<section class="hero-section">
+            <h1 class="hero-title">Welcome to ShikshaSetu</h1>
+            <p class="hero-description">
+                Your comprehensive platform for personalized career guidance, educational resources, and skill development. 
+                Navigate your educational journey with AI-powered recommendations, expert guidance, and industry insights.
+            </p>
+            
+            <div class="stats-section">
+                <div class="stat-card">
+                    <div class="stat-number">10,000+</div>
+                    <div class="stat-label">Students Guided</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Career Paths</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">AI Support</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <div class="feature-title">AI-Powered Chatbot</div>
+                <div class="feature-description">Get instant answers to your queries with our intelligent chatbot available 24/7 in multiple languages.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌐</div>
+                <div class="feature-title">Multi-Language Support</div>
+                <div class="feature-description">Access content in your preferred language with integrated Google Translator support.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <div class="feature-title">Offline Mode</div>
+                <div class="feature-description">Take quizzes offline and sync your progress when you're back online. Perfect for low network areas.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📧</div>
+                <div class="feature-title">Auto SMS Notifications</div>
+                <div class="feature-description">Stay updated with important deadlines, exam dates, and admission notifications via SMS.</div>
+            </div>
+        </div>
+    `, // Copy your existing content
+        
+        'govt-colleges': `
+            <div class="content-section">
+                <h2>🏫 AI-Powered Government Colleges</h2>
+                <p>Get personalized college recommendations using AI analysis.</p>
+                
+                <div class="filter-section">
+                    <h3>🔍 Smart College Finder</h3>
+                    <div class="filter-row">
+                        <div>
+                            <label>📍 Distance:</label>
+                            <select id="maxDistance">
+                                <option value="50">Within 50 km</option>
+                                <option value="100" selected>Within 100 km</option>
+                                <option value="200">Within 200 km</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>🎓 Type:</label>
+                            <select id="collegeType">
+                                <option value="">All Types</option>
+                                <option value="Engineering">Engineering</option>
+                                <option value="Medical">Medical</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button onclick="if(window.collegeAI) window.collegeAI.getAIRecommendations(); else alert('AI system loading...');" class="btn-primary" style="width: auto; padding: 0.6rem 2rem;">
+                        🤖 Get AI Recommendations
+                    </button>
+                </div>
+
+                <div id="loadingSection" style="display: none; text-align: center; padding: 2rem;">
+                    <h3>🤖 AI is analyzing...</h3>
+                    <div id="progressBar" style="width: 0%; height: 4px; background: #3498db;"></div>
+                </div>
+
+                <div id="recommendationsSection" style="display: none;">
+                    <div id="collegesList"></div>
+                </div>
+
+                <div id="aiInsightsSection" style="display: none;">
+                    <div id="profileInsights" class="features-grid"></div>
+                </div>
+            </div>
+        `,
+        'career-path': `
+            <div class="content-section">
+                <h2>🎯 AI-Powered Career Path Explorer</h2>
+                <p>Discover your ideal career path based on your interests, skills, and aptitude.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <div class="feature-title">Job Market Analysis</div>
+                        <div class="feature-description">Current market trends, salary ranges, and growth opportunities in different fields.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">View Market Trends</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📋</div>
+                        <div class="feature-title">Comparison Charts</div>
+                        <div class="feature-description">Side-by-side comparison of different career paths, requirements, and outcomes.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Compare Careers</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📅</div>
+                        <div class="feature-title">Timeline Visualizations</div>
+                        <div class="feature-description">Interactive career progression timelines for different fields.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">View Timeline</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <div class="feature-title">Academic Requirements</div>
+                        <div class="feature-description">Detailed academic pathways and qualification requirements for various careers.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Explore Requirements</button>
+                    </div>
+                </div>
+                
+                <div class="filter-section">
+                    <h3>🎯 Stream to Career Mapping</h3>
+                    <div class="filter-row">
+                        <div>
+                            <label>Interest Area:</label>
+                            <select>
+                                <option>Technology & Engineering</option>
+                                <option>Healthcare & Medical</option>
+                                <option>Business & Management</option>
+                                <option>Arts & Creative</option>
+                                <option>Science & Research</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Education Level:</label>
+                            <select>
+                                <option>12th Standard</option>
+                                <option>Graduate</option>
+                                <option>Post Graduate</option>
+                                <option>Professional Course</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn-primary" style="width: auto; padding: 0.6rem 2rem;">Generate Career Map</button>
+                </div>
+            </div>
+        `,
+        
+        'courses': `
+            <div class="content-section">
+                <h2>📚 Course Explorer & Recommendations</h2>
+                <p>Discover courses tailored to your career goals with AI-powered recommendations.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🏛️</div>
+                        <div class="feature-title">Government College Directory</div>
+                        <div class="feature-description">Comprehensive database of government colleges with admission criteria and seat availability.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Browse Colleges</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📖</div>
+                        <div class="feature-title">Course Information</div>
+                        <div class="feature-description">Detailed information about various undergraduate and postgraduate courses.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">View Courses</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <div class="feature-title">Special Study Programs</div>
+                        <div class="feature-description">Information about specialized programs, research opportunities, and skill development courses.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Explore Programs</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🎓</div>
+                        <div class="feature-title">Achievements & Certifications</div>
+                        <div class="feature-description">Track your academic achievements and professional certifications.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">View Achievements</button>
+                    </div>
+                </div>
+                
+                <div class="course-timeline">
+                    <h3>📅 Course Timeline</h3>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">📝</div>
+                        <div>Application Period: March - May</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">📋</div>
+                        <div>Entrance Exams: April - June</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">🎯</div>
+                        <div>Results & Counselling: July - August</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">🏫</div>
+                        <div>Academic Session Begins: September</div>
+                    </div>
+                </div>
+            </div>
+        `,
+        
+        'aptitude': `
+            <div class="content-section">
+                <h2>🧠 Comprehensive Aptitude Assessment</h2>
+                <p>Discover your strengths and potential career matches through scientific aptitude testing.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <div class="feature-title">Subject Preference Test</div>
+                        <div class="feature-description">Identify your academic interests and subject preferences for better career alignment.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Take Test</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">💪</div>
+                        <div class="feature-title">Strength Assessment</div>
+                        <div class="feature-description">Analyze your core strengths and abilities across various skill domains.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Assess Strengths</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <div class="feature-title">Stream Selection Quiz</div>
+                        <div class="feature-description">Get personalized recommendations for academic stream selection.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Start Quiz</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <div class="feature-title">Job Market Analysis</div>
+                        <div class="feature-description">Understand market demand and opportunities in your areas of interest.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">View Analysis</button>
+                    </div>
+                </div>
+                
+                <div class="quiz-container">
+                    <h3>🎯 Quick Aptitude Assessment</h3>
+                    <div class="question">
+                        <h4>Which type of activities do you enjoy most?</h4>
+                        <div class="options">
+                            <div class="option" onclick="this.classList.toggle('selected')">Problem-solving and analytical thinking</div>
+                            <div class="option" onclick="this.classList.toggle('selected')">Creative and artistic expression</div>
+                            <div class="option" onclick="this.classList.toggle('selected')">Working with people and communication</div>
+                            <div class="option" onclick="this.classList.toggle('selected')">Hands-on technical work</div>
+                        </div>
+                    </div>
+                    <button class="btn-primary" style="width: auto; margin-top: 1rem;">Continue Assessment</button>
+                </div>
+            </div>
+        `,
+        
+        'resources': `
+            <div class="content-section">
+                <h2>📖 Comprehensive E-Resources Library</h2>
+                <p>Access a vast collection of educational materials, tools, and resources for your academic journey.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <div class="feature-title">Academic Skill Development</div>
+                        <div class="feature-description">Study materials, practice tests, and skill-building resources for academic excellence.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Access Resources</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">💻</div>
+                        <div class="feature-title">Technical Material</div>
+                        <div class="feature-description">Programming tutorials, software guides, and technical documentation.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Browse Technical Content</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📝</div>
+                        <div class="feature-title">Career Preparation</div>
+                        <div class="feature-description">Interview guides, resume templates, and career preparation materials.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Prepare for Career</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <div class="feature-title">Local & Regional Resources</div>
+                        <div class="feature-description">State-specific educational resources, government schemes, and local opportunities.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Explore Local Resources</button>
+                    </div>
+                </div>
+                
+                <div class="filter-section">
+                    <h3>🔍 Resource Categories</h3>
+                    <div class="filter-row">
+                        <div>
+                            <label>Resource Type:</label>
+                            <select>
+                                <option>Study Materials</option>
+                                <option>Practice Tests</option>
+                                <option>Video Tutorials</option>
+                                <option>Reference Books</option>
+                                <option>Research Papers</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Subject Area:</label>
+                            <select>
+                                <option>Mathematics</option>
+                                <option>Science</option>
+                                <option>Technology</option>
+                                <option>Business</option>
+                                <option>Languages</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn-primary" style="width: auto; padding: 0.6rem 2rem;">Search Resources</button>
+                </div>
+            </div>
+        `,
+        
+        'videos': `
+            <div class="content-section">
+                <h2>🎥 Interactive Video Learning Platform</h2>
+                <p>Learn through engaging video content from expert instructors and industry professionals.</p>
+                
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-thumbnail">🎓</div>
+                        <div class="video-info">
+                            <div class="video-title">Career Guidance Masterclass</div>
+                            <div class="video-description">Complete guide to career planning and decision making</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%"></div>
+                            </div>
+                            <small>65% Complete • 2.5 hours remaining</small>
+                        </div>
+                    </div>
+                    
+                    <div class="video-card">
+                        <div class="video-thumbnail">💻</div>
+                        <div class="video-info">
+                            <div class="video-title">Programming Fundamentals</div>
+                            <div class="video-description">Learn the basics of programming and software development</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%"></div>
+                            </div>
+                            <small>30% Complete • 5 hours remaining</small>
+                        </div>
+                    </div>
+                    
+                    <div class="video-card">
+                        <div class="video-thumbnail">📊</div>
+                        <div class="video-info">
+                            <div class="video-title">Data Science Essentials</div>
+                            <div class="video-description">Introduction to data analysis and machine learning</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <small>Not Started • 8 hours total</small>
+                        </div>
+                    </div>
+                    
+                    <div class="video-card">
+                        <div class="video-thumbnail">🏥</div>
+                        <div class="video-info">
+                            <div class="video-title">Medical Career Pathways</div>
+                            <div class="video-description">Explore different specializations in healthcare</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                            <small>Completed • Certificate Available</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="features-grid" style="margin-top: 2rem;">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎬</div>
+                        <div class="feature-title">Video Lectures</div>
+                        <div class="feature-description">Access recorded lectures from top educators and industry experts.</div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <div class="feature-title">Mobile Learning</div>
+                        <div class="feature-description">Learn on-the-go with mobile-optimized video content and offline viewing.</div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🏆</div>
+                        <div class="feature-title">Certification Programs</div>
+                        <div class="feature-description">Earn certificates upon completion of video courses and assessments.</div>
+                    </div>
+                </div>
+            </div>
+        `,
+        
+          
+        'gamified': `
+            <div class="content-section">
+                <h2>🎮 Gamified Learning Experience</h2>
+                <p>Make learning fun and engaging with our game-based educational platform featuring rewards and achievements.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🏆</div>
+                        <div class="feature-title">Achievement System</div>
+                        <div class="feature-description">Earn badges and certificates as you complete learning modules and reach milestones.</div>
+                        <div class="progress-bar" style="margin-top: 1rem;">
+                            <div class="progress-fill" style="width: 70%"></div>
+                        </div>
+                        <small>Level 7 - 70% to next level</small>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <div class="feature-title">Leaderboards</div>
+                        <div class="feature-description">Compete with peers and track your progress on subject-wise and overall leaderboards.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">View Rankings</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <div class="feature-title">Interactive Challenges</div>
+                        <div class="feature-description">Participate in daily challenges, quizzes, and skill-based competitions.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Take Challenge</button>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <div class="feature-title">Skill Mastery Path</div>
+                        <div class="feature-description">Follow structured learning paths with clear progression markers and rewards.</div>
+                        <button class="btn-primary" style="margin-top: 1rem;">Start Journey</button>
+                    </div>
+                </div>
+                
+                <div class="stats-section" style="margin-top: 2rem;">
+                    <div class="stat-card">
+                        <div class="stat-number">🏅 15</div>
+                        <div class="stat-label">Badges Earned</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">⭐ 2,450</div>
+                        <div class="stat-label">Points Collected</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">📈 #23</div>
+                        <div class="stat-label">Global Ranking</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">🔥 7</div>
+                        <div class="stat-label">Day Streak</div>
+                    </div>
+                </div>
+                
+                <div class="quiz-container">
+                    <h3>🎲 Today's Challenge</h3>
+                    <div class="question">
+                        <h4>Mathematics Quick Quiz - Algebra Basics</h4>
+                        <p>Solve: If 2x + 5 = 15, what is the value of x?</p>
+                        <div class="options">
+                            <div class="option" onclick="this.classList.toggle('selected')">x = 5</div>
+                            <div class="option" onclick="this.classList.toggle('selected')">x = 10</div>
+                            <div class="option" onclick="this.classList.toggle('selected')">x = 15</div>
+                            <div class="option" onclick="this.classList.toggle('selected')">x = 20</div>
+                        </div>
+                        <p style="margin-top: 1rem;"><strong>Reward:</strong> 50 points + Math Solver badge</p>
+                    </div>
+                    <button class="btn-primary" style="width: auto; margin-top: 1rem;">Submit Answer</button>
+                </div>
+            </div>
+        `
+        // Copy all your other sections from working fresh.html
+    };
+
+    // Copy all your existing functions: showContent, openModal, handleLogin, etc.
+    
+    // Updated showContent function
+    function showContent(section, element) {
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.classList.remove('active');
+        });
+        element.classList.add('active');
+        
+        const contentArea = document.getElementById('content-area');
+        contentArea.innerHTML = contentData[section] || '<p>Content not found</p>';
+        
+        // Initialize AI for government colleges
+        if (section === 'govt-colleges' && window.collegeAI) {
+            window.collegeAI.initializeGovtCollegesSection();
+        }
+    }
+
+    // Copy all your other existing functions...
+
+    document.addEventListener('DOMContentLoaded', function() {
+        showContent('dashboard', document.querySelector('.nav-item.active'));
+    });
+    
+</script>
+
+<!-- AI College System Integration -->
+<script src="static/js/college_ai.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    if (typeof CollegeRecommendationSystem !== 'undefined') {
+        window.collegeAI = new CollegeRecommendationSystem();
+    }
+});
+</script>
+</body>
+</html>
